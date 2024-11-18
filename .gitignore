@@ -10,8 +10,11 @@
 *.userosscache
 *.sln.docstates
 
+
+
 # front
 frontend/node_modules
+Client/node_modules
 
 # User-specific files (MonoDevelop/Xamarin Studio)
 *.userprefs
